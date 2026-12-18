@@ -2,6 +2,7 @@
 """Print the day-three status line and save it where the judge looks.
 
 Delegation was the plan. Delegation, recursively, was also the outcome.
+Three agents, one blocker, and a standup that can finally vote on it.
 """
 
 import sys
